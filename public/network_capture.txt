@@ -1,0 +1,27 @@
+PCAP Analysis Challenge
+======================
+
+Network Forensics Challenge
+
+This file contains a network packet capture (PCAP) that needs to be analyzed.
+In a real CTF scenario, this would be an actual .pcap file containing network traffic.
+
+Challenge Description:
+Analyze the network traffic to find a flag that was transmitted in plain text.
+
+Tools needed:
+- Wireshark
+- tcpdump
+- NetworkMiner
+- Bro/Zeek
+
+What to look for:
+1. HTTP traffic
+2. FTP communications
+3. DNS queries
+4. Unencrypted protocols
+5. Base64 encoded data in headers
+
+The flag is hidden somewhere in the network communications.
+
+Flag format: CTF{wireshark_is_powerful}

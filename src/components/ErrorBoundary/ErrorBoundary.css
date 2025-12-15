@@ -1,0 +1,136 @@
+.error-boundary {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.error-boundary__container {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.error-boundary__icon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+.error-boundary__title {
+  color: #2d3748;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.error-boundary__message {
+  color: #4a5568;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.error-boundary__error-id {
+  background: #f7fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 24px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  color: #2d3748;
+}
+
+.error-boundary__actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.error-boundary__button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.error-boundary__button--primary {
+  background: #4299e1;
+  color: white;
+}
+
+.error-boundary__button--primary:hover {
+  background: #3182ce;
+  transform: translateY(-1px);
+}
+
+.error-boundary__button--secondary {
+  background: #e2e8f0;
+  color: #4a5568;
+}
+
+.error-boundary__button--secondary:hover {
+  background: #cbd5e0;
+  transform: translateY(-1px);
+}
+
+.error-boundary__details {
+  text-align: left;
+  margin-top: 24px;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.error-boundary__details summary {
+  background: #f7fafc;
+  padding: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.error-boundary__details summary:hover {
+  background: #edf2f7;
+}
+
+.error-boundary__stack {
+  background: #1a202c;
+  color: #e2e8f0;
+  padding: 16px;
+  margin: 0;
+  font-family: 'Courier New', monospace;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 768px) {
+  .error-boundary__container {
+    padding: 24px;
+    margin: 20px;
+  }
+  
+  .error-boundary__title {
+    font-size: 1.5rem;
+  }
+  
+  .error-boundary__actions {
+    flex-direction: column;
+  }
+  
+  .error-boundary__button {
+    width: 100%;
+  }
+}

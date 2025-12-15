@@ -1,0 +1,18 @@
+CTF Challenge Binary
+=====================
+
+This is a sample binary challenge file for testing the download functionality.
+
+In a real CTF, this would be an actual executable binary that participants need to reverse engineer.
+
+Instructions:
+1. Download this file
+2. Analyze it with tools like:
+   - file command
+   - strings command
+   - hexdump
+   - disassembler (Ghidra, IDA Pro, etc.)
+
+Flag format: CTF{...}
+
+Good luck!

@@ -1,0 +1,161 @@
+.loading-spinner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.loading-spinner__circle {
+  position: relative;
+  display: inline-block;
+  border-radius: 50%;
+}
+
+.loading-spinner__path {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  border-top-color: currentColor;
+  animation: loading-spin 1s linear infinite;
+}
+
+/* Size variants */
+.loading-spinner--small .loading-spinner__circle {
+  width: 20px;
+  height: 20px;
+}
+
+.loading-spinner--medium .loading-spinner__circle {
+  width: 32px;
+  height: 32px;
+}
+
+.loading-spinner--large .loading-spinner__circle {
+  width: 48px;
+  height: 48px;
+}
+
+.loading-spinner--xlarge .loading-spinner__circle {
+  width: 64px;
+  height: 64px;
+}
+
+/* Color variants */
+.loading-spinner--primary {
+  color: #4299e1;
+}
+
+.loading-spinner--secondary {
+  color: #718096;
+}
+
+.loading-spinner--success {
+  color: #48bb78;
+}
+
+.loading-spinner--error {
+  color: #f56565;
+}
+
+.loading-spinner--warning {
+  color: #ed8936;
+}
+
+.loading-spinner--white {
+  color: white;
+}
+
+.loading-spinner__text {
+  color: #4a5568;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.loading-spinner--white .loading-spinner__text {
+  color: white;
+}
+
+.loading-spinner__overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: var(--z-modal);
+  backdrop-filter: blur(2px);
+}
+
+/* Responsive spinner sizes */
+@media (max-width: 768px) {
+  .loading-spinner--large .loading-spinner__circle {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .loading-spinner--xlarge .loading-spinner__circle {
+    width: 56px;
+    height: 56px;
+  }
+  
+  .loading-spinner__text {
+    font-size: var(--font-size-sm);
+  }
+}
+
+@media (max-width: 480px) {
+  .loading-spinner--medium .loading-spinner__circle {
+    width: 28px;
+    height: 28px;
+  }
+  
+  .loading-spinner--large .loading-spinner__circle {
+    width: 36px;
+    height: 36px;
+  }
+  
+  .loading-spinner--xlarge .loading-spinner__circle {
+    width: 48px;
+    height: 48px;
+  }
+  
+  .loading-spinner__text {
+    font-size: var(--font-size-xs);
+  }
+}
+
+/* Accessibility improvements */
+.loading-spinner[role="status"] {
+  /* Ensure screen readers announce loading state */
+}
+
+.loading-spinner__text {
+  /* Ensure text is readable */
+  min-height: 1.2em;
+}
+
+@keyframes loading-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .loading-spinner__text {
+    color: #e2e8f0;
+  }
+  
+  .loading-spinner__overlay {
+    background: rgba(45, 55, 72, 0.8);
+  }
+}

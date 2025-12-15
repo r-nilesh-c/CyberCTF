@@ -1,0 +1,63 @@
+.network-status {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9997;
+  padding: 12px 16px;
+  text-align: center;
+  font-size: 0.9rem;
+  transform: translateY(-100%);
+  transition: transform 0.3s ease;
+}
+
+.network-status--offline {
+  background: #f56565;
+  color: white;
+  transform: translateY(0);
+}
+
+.network-status--slow {
+  background: #ed8936;
+  color: white;
+  transform: translateY(0);
+}
+
+.network-status__content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.network-status__icon {
+  font-size: 1.1rem;
+}
+
+.network-status__message {
+  font-weight: 600;
+}
+
+.network-status__submessage {
+  font-size: 0.8rem;
+  opacity: 0.9;
+  margin-left: 8px;
+}
+
+@media (max-width: 768px) {
+  .network-status {
+    padding: 8px 12px;
+    font-size: 0.8rem;
+  }
+  
+  .network-status__content {
+    flex-direction: column;
+    gap: 4px;
+  }
+  
+  .network-status__submessage {
+    margin-left: 0;
+  }
+}
